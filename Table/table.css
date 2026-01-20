@@ -1,0 +1,37 @@
+body{
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+}
+
+table{
+  width: 80%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  background: white;
+}
+
+caption{
+  font-size: 22px;
+  font-weight: bold;
+  margin: 15px;
+}
+
+th, td{
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+}
+
+thead{
+  background: #dfe6e9;
+}
+
+tfoot{
+  background: #b2bec3;
+  font-weight: bold;
+}
+
+.left{
+  text-align: left;
+  padding-left: 15px;
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Practice Form</title>
+
+<!-- External CSS Link -->
+<link rel="stylesheet" href="/form.css">
+</head>
+
+<body>
+
+<div class="container">
+<h1>Student Practice Form</h1>
+
+<form action="#" method="post">
+
+<input type="hidden" name="form_id" value="HTML_Practice_001">
+
+<!-- Personal Info -->
+<fieldset>
+<legend>Personal Information</legend>
+
+<label>Name</label>
+<input type="text" placeholder="Enter full name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter email" required>
+
+<label>Phone</label>
+<input type="tel" pattern="[0-9]{10}" placeholder="10 digit number">
+
+<div class="row">
+<div>
+<label>Age</label>
+<input type="number" min="1" max="100">
+</div>
+
+<div>
+<label>Date of Birth</label>
+<input type="date">
+</div>
+</div>
+
+<label>Favorite Color</label>
+<input type="color">
+
+<label>Skill Level (0-10)</label>
+<input type="range" min="0" max="10">
+
+</fieldset>
+
+<!-- Course Selection -->
+<fieldset>
+<legend>Course Details</legend>
+
+<label>Select Course</label>
+<select required>
+<option value="">Choose</option>
+<option>HTML</option>
+<option>CSS</option>
+<option>JavaScript</option>
+<option>.NET</option>
+</select>
+
+<label>Select Topics Known</label>
+<select multiple size="4">
+<option>Forms</option>
+<option>Selectors</option>
+<option>Flexbox</option>
+<option>Grid</option>
+</select>
+
+<label>Preferred Study Time</label>
+<input type="time">
+
+</fieldset>
+
+<!-- Choices -->
+<fieldset>
+<legend>Preferences</legend>
+
+<label>Learning Mode</label>
+<input class="inline" type="radio" name="mode"> Online
+<input class="inline" type="radio" name="mode"> Offline
+
+<br><br>
+
+<label>Tools You Use</label>
+<input class="inline" type="checkbox"> VS Code
+<input class="inline" type="checkbox"> Git
+<input class="inline" type="checkbox"> Chrome DevTools
+
+</fieldset>
+
+<!-- Upload & Message -->
+<fieldset>
+<legend>Extra</legend>
+
+<label>Upload Notes</label>
+<input type="file">
+
+<label>Your Message</label>
+<textarea rows="4" placeholder="Write here..."></textarea>
+
+</fieldset>
+
+<button type="submit">Submit Form</button>
+<button type="reset" class="reset">Reset</button>
+
+</form>
+</div>
+
+</body>
+</html>
